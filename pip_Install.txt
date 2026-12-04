@@ -1,0 +1,2 @@
+pip install fastapi uvicorn requests mysql-connector-python
+pip install psycopg

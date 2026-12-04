@@ -1,0 +1,13 @@
+# 1. Normal sync (broken vs fixed)
+python sync_worker.py --strategy broken --mode normal --db-password amol@1234
+python sync_worker.py --strategy fixed  --mode normal --db-password amol@1234
+
+# 2. Simulate HTTP 429 retry
+python sync_worker.py --strategy fixed  --mode 429 --db-password amol@1234
+
+# 3. Simulate out-of-order older timestamp
+python sync_worker.py --strategy broken --mode out_of_order --db-password amol@1234
+python sync_worker.py --strategy fixed  --mode out_of_order --db-password amol@1234
+
+# 4. Simulate mid-batch bad payload
+python sync_worker.py --strategy fixed  --mode partial_fail --db-password amol@1234

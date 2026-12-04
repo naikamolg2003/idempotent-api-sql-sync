@@ -1,0 +1,13 @@
+# 1. Normal sync (broken vs fixed)
+python sync_worker_postgres.py --strategy broken --mode normal --db-password postgres
+python sync_worker_postgres.py --strategy fixed  --mode normal --db-password postgres
+
+# 2. HTTP 429 retry test
+python sync_worker_postgres.py --strategy fixed  --mode 429 --db-password postgres
+
+# 3. Out-of-order timestamp test
+python sync_worker_postgres.py --strategy broken --mode out_of_order --db-password postgres
+python sync_worker_postgres.py --strategy fixed  --mode out_of_order --db-password postgres
+
+# 4. Mid-batch malformed payload pre-check test
+python sync_worker_postgres.py --strategy fixed  --mode partial_fail --db-password postgres

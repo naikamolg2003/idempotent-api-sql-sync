@@ -1,0 +1,111 @@
+REST API & SQL Database Integration Developer – Existing Application Support
+
+
+
+Summary
+
+We are seeking an experienced back-end developer to assist with reviewing and troubleshooting an existing application that integrates with third-party REST APIs and SQL databases.
+
+
+
+The initial engagement involves understanding an existing integration, reviewing data synchronization processes, identifying potential inconsistencies, and recommending practical improvements.
+
+
+
+We are looking for someone with strong hands-on experience supporting existing applications rather than someone focused exclusively on new development.
+
+
+
+Required Experience
+
+
+
+Strong experience developing and troubleshooting REST API integrations.
+Experience working with SQL databases and data synchronization.
+Ability to investigate integration errors, data inconsistencies, and application-level issues.
+Experience reviewing and maintaining existing application code.
+Familiarity with cloud-hosted application environments.
+Ability to troubleshoot independently with limited documentation.
+Clear technical communication and documentation skills.
+
+
+Initial Project Scope
+
+
+
+The initial assignment will involve up to 4 hours of read-only technical discovery.
+
+
+
+The selected developer will review the available integration components, identify areas requiring further investigation, and provide a concise summary of findings and recommended next steps.
+
+
+
+No Production modifications or configuration changes are authorized during the initial review.
+
+
+
+An additional 4 hours may be approved separately for a clearly defined follow-up task.
+
+
+
+Deliverables
+
+
+
+A brief technical assessment outlining the components reviewed, findings, potential issues, and recommended actions.
+
+
+
+Additional Opportunities
+
+
+
+There is potential for future project-based assignments involving API integrations, database development, and application troubleshooting.
+
+
+
+All assignments will have clearly defined scopes and approved hours.
+
+
+
+When Applying
+
+
+
+Please describe a previous project where you personally investigated and resolved an issue involving a third-party REST API and SQL database integration.
+
+
+
+Include a brief explanation of the problem, your troubleshooting approach, and the outcome.
+
+
+
+Please also identify the programming languages and database technologies you have worked with professionally.
+
+
+
+Project Type:Ongoing project
+You will be asked to answer the following questions when submitting a proposal:
+
+Describe a third-party REST API integration issue you personally troubleshot involving a SQL database. What was the root cause, and how did you resolve it?
+You have four hours to investigate an unfamiliar application with limited documentation. How would you approach the investigation, and what findings would you deliver?
+Describe your recent experience with similar projects
+Please list any certifications related to this project
+
+
+Skills and experience
+
+Mandatory skills
+
+
+
+API
+
+SQL
+
+MySQL
+
+REST API
+
+API Integration
